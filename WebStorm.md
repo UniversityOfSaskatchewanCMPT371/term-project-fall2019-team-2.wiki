@@ -22,4 +22,5 @@ WebStorm automatically adds the project config files to the .gitignore list as t
 #### Step 6: Change the "Scripts" drop-down to "start"
 ![Step 6](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall2019-team-2/blob/master/documents/wikidocs/webstorm_config_guide/Step%206%20Change%20npm%20Scripts%20to%20Start.png)
 
-
+#### Step 7: Run the "npm start" command in the WebStorm terminal. Note that this step may not be necessary, but probably won't hurt to do.
+![Step 7](https://github.com/UniversityOfSaskatchewanCMPT371/term-project-fall2019-team-2/blob/master/documents/wikidocs/webstorm_config_guide/Step%207%20Run%20the%20npm%20start%20command.png)
